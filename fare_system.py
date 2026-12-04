@@ -24,8 +24,6 @@ class Vehicle(ABC):
     else:
       print("Invalid capacity.")
 
-# set_capacity only accepts a whole number greater than 0.
-# Otherwise, print "Invalid capacity." and keep the old value.
   @abstractmethod
   def compute_fare(self, distance_km):
     pass
